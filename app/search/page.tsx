@@ -18,7 +18,7 @@ const searchResults = [
     type: "Heritage Site",
     location: "Mysore, Karnataka",
     rating: 4.6,
-    image: "/mysore-palace-illuminated.jpg",
+    image: "/mysorepalace.webp",
     description: "Magnificent royal palace with Indo-Saracenic architecture",
     category: "Heritage",
   },
